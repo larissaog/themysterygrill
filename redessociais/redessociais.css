@@ -1,0 +1,49 @@
+.compartilhada{
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.redes{
+    margin-top: 30px;
+    padding-top: 60px;
+    
+
+}
+.img{
+   margin: 10px;
+   
+}
+
+.pai{
+
+height: 500px;
+width: 400px;
+border: 1px solid black;
+border-radius: 20px;
+margin-left: 750px;
+margin-top: 200px;
+
+  
+
+
+}
+
+
+
+.text{
+  text-decoration: none;
+}
+
+.saida{
+    display: flex;
+    justify-content: end;
+}
+
+header{
+    
+}
+

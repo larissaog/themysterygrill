@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+
+    <form action="" class="formulario">
+        <fieldset>
+            <legend>Informações Pessoais</legend>
+            <h5>Nome: <input type="text" required></h5>
+            <h5>Email: <input type="email" placeholder="@gmail.com" required></h5>
+            <h5>Data de Nascimento: <input type="date" required> </h5>
+           
+
+            <h5>Cep: <input type="number" required></h5>
+
+            <h5>Estado:
+               <select name="" id="" required> 
+                <option value="">Selecione</option>
+                <option value="">Acre (AC)</option>
+                <option value="">Alagoas (AL)</option>
+                <option value="">Amapá (AP)</option>
+                <option value="">Amazonas (AM)</option>
+                <option value="">Bahia (BA)</option>
+                <option value="">Ceará (CE)</option>
+                <option value="">Espírito Santo (ES)</option>
+                <option value="">Goiás (GO)</option>
+                <option value="">Maranhão (MA)</option>
+                <option value="">Mato Grosso (MT)</option>
+                <option value="">Mato Grosso do Sul (MS)</option>
+                <option value="">Minas Gerais (MG)</option>
+                <option value="">Pará (PA)</option>
+                <option value="">Paraíba (PB)</option>
+                <option value="">Paraná (PR)</option>
+                <option value="">Pernambuco (PE)</option>
+                <option value="">Piauí (PI)</option>
+                <option value="">Rio de Janeiro (RJ)</option>
+                <option value="">Rio Grande do Norte (RN)</option>
+                <option value="">Rio Grande do Sul (RS)</option>
+                <option value="">Rondônia (RO)</option>
+                <option value="">Roraima (RR)</option>
+                <option value="">Santa Catarina (SC)</option>
+                <option value="">São Paulo (SP)</option>
+                <option value="">Sergipe (SE)</option>
+                <option value="">Tocantins (TO)</option>
+                <option value="">Distrito Federal (DF)</option>
+               </select>
+            </h5>
+            <h5>Cidade: <input type="text" required></h5>
+           <h5>Bairro: <input type="text" required> Numero: <input type="number" required class="numero"></h5>
+
+            <h5>Ponto de Referencia: <input type="text" placeholder="ex:ao lado da estação" ></h5>
+             <h5>Senha: <input type="password" maxlength="8" required></h5>
+          
+          <button type="submit" class="botao1" id="botao">Enviar</button>
+          <button type="reset" class="botao2" id="botao">Limpar</button></form>
+          
+          </fieldset>
+
+        <fieldset class="pagamento">
+    <legend>Que tal deixar as Informações Salvas?</legend>
+    <h5 id="hpagamento">Escolha a forma de pagamento:
+      <select id="formaPagamento">
+        <option value="">Selecione</option>
+        <option value="pix">Pix</option>
+        <option value="cartao">Cartão de Crédito/Débito</option>
+        <option value="dinheiro">Dinheiro</option>
+      </select>
+    </h5>
+  <div id="pix" class="opcao-pagamento">
+  <h6>Pagamento via Pix</h6>
+  <img src="./img/qrcode.jpg" alt="QR Code Pix" height="100px" width="100px">
+  
+  <!-- contagem -->
+   <p>Você tem 20 minutos para completar sua transação.</p>
+  <p id="contador" style="margin-top: 0.5rem; font-weight: bold;">20:00</p>
+</div>
+
+
+  <div id="cartao" class="opcao-pagamento">
+    <h6>Pagamento com Cartão</h6>
+    <label>Número do Cartão:</label>
+    <input type="text" placeholder="0000 0000 0000 0000"><br><br>
+    <label>Nome: </label>
+    <input type="text" placeholder="Nome impresso no cartão"><br><br>
+    <label>CPF: </label>
+<input type="number" placeholder="***.***.***-**" maxlength="8"><br><br>
+    <label>Validade:</label>
+    <input type="number" placeholder="MM/AA"><br><br>
+    <label>CVV:</label>
+    <input type="number" placeholder="123" maxlength="3">
+    
+    
+  </div>
+
+  <div id="dinheiro" class="opcao-pagamento">
+    <h6>Pagamento em Dinheiro</h6>
+    <label>Troco para quanto?</label>
+    <input type="number" placeholder="Ex: R$ 100,00">
+  </div>
+
+  <button class="buton-pagamento">Enviar</button>
+</fieldset>
+
+  
+
+  <script>
+    const select = document.getElementById("formaPagamento");
+    const opcoes = document.querySelectorAll(".opcao-pagamento");
+
+    select.addEventListener("change", function () {
+      // Esconde todas
+      opcoes.forEach(div => div.style.display = "none");
+      // Mostra apenas a escolhida
+      if (this.value) {
+        document.getElementById(this.value).style.display = "block";
+      }
+    });
+
+
+  // Contador regressivo de 20 minutos
+     let tempo = 20 * 60;
+  const contador = document.getElementById('contador');
+
+  const intervalo = setInterval(() => {
+    const minutos = Math.floor(tempo / 60);
+    const segundos = tempo % 60;
+
+    // Formatar como mm:ss (ex: 09:05)
+    contador.textContent = `${String(minutos).padStart(2,'0')}:${String(segundos).padStart(2,'0')}`;
+    
+    tempo--;
+
+    if (tempo < 0) {
+      clearInterval(intervalo);
+      contador.textContent = "Tempo esgotado!";
+    }
+  }, 1000);
+    
+  </script>
+    
+
+           
+  
+
+
+    
+    
+</body>
+</html>

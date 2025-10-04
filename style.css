@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+
+
+
+nav{
+background-color: #000000;
+height: 80px;
+display: flex;
+justify-content: space-between;
+/* padding: 0 10px; */
+ align-items: center;
+
+
+
+}
+
+.image {
+  display: flex;
+  align-items: center; /* centraliza a imagem verticalmente */
+  margin-top: 20px;
+  margin-left: 10px;
+}
+
+nav a{
+color: white;
+font-size: 25px;
+text-decoration: none;
+margin-right: 40px;
+
+
+}
+
+
+
+
+header{
+    background-color: #000000;
+}
+
+/* config da logo */
+
+.img-principal{
+    width: 90%;
+    height: 1000px;
+   margin-left: 100px;
+   border-radius: 100px;
+    
+}
+
+.div-img{
+    margin-top: 10px;
+}
+
+
+/* info sobre a hamburgueria */
+
+.sobre{
+    margin-top: 80px;
+   text-align: center;
+   background-color: #C7A008;
+   height: 600px;
+}
+.sobreh1{
+    margin-top: 20px;
+
+}
+
+.imgsobre{
+    margin-top: 60px;
+
+}
+
+.estrela{
+    margin-top: 50px;
+    padding: 10px;
+}
+
+.introducao{
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+.introducao2{
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+
+/* cards com produtos */
+
+/* .produtos{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    height: 600px;
+    padding-bottom: 100px;
+
+}
+
+
+.pai{
+    display: flex;
+    justify-content: space-between;
+
+    
+
+}
+
+.produto1{
+    border: 3px solid #003459;
+    border-radius: 15px;
+    width: 400px;
+    height: 500px;
+    margin-top: 120px;
+    margin-left: 50px;
+    margin-right: 120px;
+    padding-top: 15px;
+    transition: 1s;
+
+}
+
+.produto1:hover{
+    transform: translateY(-20px);
+}
+
+#img-produtos{
+    margin-left: 100px;
+}
+
+
+#descricao-produtos{
+    margin-top: 40px;
+    text-align: center;
+
+}
+
+#title-produtos{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 30px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+#button-produtos{
+    margin-top: 85px;
+    margin-left: 100px;
+    width: 200px;
+    height: 25px;
+    border-radius: 4px;
+    background-color: #003459;
+    color: white;
+    cursor: pointer;
+
+
+} */
+
+.pai{
+    display: flex;
+    height: 630px;
+    margin-top: 200px;
+    justify-content: space-between;
+}
+.produto1{
+    margin-left: 50px;
+    margin-right: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    height: 500px;
+    width: 600px;
+    transition: 1s;
+}
+.produto1:hover{
+    transform: translateY(-20px);
+}
+
+#img-produtos{
+    margin-left: 100px;
+    margin-top: 30px;
+}
+
+#descricao-produtos{
+    margin-top: 20px;
+    text-align: center;
+}
+
+#title-produtos{
+    margin-top: 25px;
+    text-align: center;
+   font-family: "Bebas Neue", sans-serif;
+ 
+}
+
+
+#button-produtos{
+    margin-top: 85px;
+    margin-left: 100px;
+    width: 200px;
+    height: 25px;
+    border-radius: 4px;
+    background-color: #003459;
+    color: white;
+    cursor: pointer;
+
+
+}
+
+
+
+/* imagens de promocão */
+
+
+/* .promocao{
+background-color: #C7A008;
+margin-top: 100px;
+
+}
+
+
+
+.pai2{
+
+display: flex;
+gap: 20px;
+
+}
+
+.promo1{
+    margin-top: 200px;
+    margin-right: 50px;
+    margin-left: 120px;
+    
+
+}
+
+ */
+
+.pai2{
+    display: flex;
+    margin-top: 100px;
+    margin-left: 40px;
+}
+
+.promocao{
+    background-color: #C7A008;
+    height: 800px;
+}
+.carddiferente{
+    border: 1px solid black;
+}
+
+.buton-promo{
+   margin-top: 40px;
+   width: 300px;
+  
+   transition: 2s;
+   margin-left: 120px;
+   font-size: 20px;
+   background-color: #003459;
+   color: white;
+   border-radius: 7px;
+   padding: 5px;        
+}
+.buton-promo:hover{
+padding: 10px;
+
+}
+
+.title-promocao{
+display: flex;
+justify-content: center;
+padding-top: 30px;
+font-family: "Bebas Neue", sans-serif;
+ font-size: 40px;
+ color: #003459;
+
+}
+
+
+/* feedback dos clientes */
+
+.clientes{
+margin-top: 150px;
+background-color: #003459;
+height: 500px;
+margin-bottom: 40px;
+
+}
+
+.pai3{
+display: flex;
+justify-content: space-between;
+margin-left: 100px;
+margin-right: 100px;
+margin-bottom: 300px;
+
+}
+
+
+
+.img-cliente{
+    margin-left: 5px;
+    margin-top: 5px;
+    border-radius: 20px;
+
+}
+
+.classificacao{
+    margin-top: 30px;
+    margin-left: 25px;
+}
+
+.cliente1{
+border: 1px solid black;
+height: 250px;
+width: 300px;
+background-color: #c5c5c5;
+margin-top: 120px;
+}
+
+.imageee{
+    display: flex;
+}
+
+.name{
+    margin-top: 35px;
+    margin-left: 10px;
+    
+}
+
+.feedback{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.video{
+    margin-bottom: 40px;
+}
+
+.subir{
+    margin-left: 50px;
+    background-color: #ffffff;
+    width: 40px;
+    height: 50px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    margin-top: 15px;
+    
+}
+
+.flecha{
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+footer{
+    background-color: rgb(0, 0, 0);
+    height: 170px;
+}
+
+.tile-footer{
+    color: white;
+}
+
+
+.emailss{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(-70px);
+}
+
+.lupe{
+    filter: invert(100%);
+}
+.input{
+    transform: translateY(-10px);
+    margin-left: 10px;
+    width: 200px;
+    height: 20px;
+    border-radius: 20px;
+    
+}
+
+.oi{
+    color: white;
+    text-align: center;
+    margin-left: 17px;
+}
+
+.brasil{
+    display: flex;
+    justify-content: end;
+    margin-right: 15px;
+}
